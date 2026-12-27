@@ -1,0 +1,9 @@
+target/
+.git/
+.idea/
+.vscode/
+.junie/
+*.iml
+.env
+.env.*
+*.log

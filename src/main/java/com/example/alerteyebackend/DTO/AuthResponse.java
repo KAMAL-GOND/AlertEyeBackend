@@ -8,11 +8,10 @@ import lombok.Data;
 @Builder
 @AllArgsConstructor
 public class AuthResponse {
-    private String acesstoken;
-    private String TokenType;
-    private long ExpiresIn;
+    private String accessToken;
+    private String tokenType;
+    private long expiresInMs;
     private String userId;
     private String email;
     private String fullName;
-
 }

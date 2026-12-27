@@ -11,16 +11,12 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 public class ContactSyncRequest {
-    @NotBlank
+    @NotBlank(message = "Contact id is required")
     private String id;
-    @NotBlank private String name;
-    @NotBlank private String phoneNumber;
-}
 
-//@Data
-//@Builder
-//public class ContactResponse {
-//    private String id;
-//    private String name;
-//    private String phoneNumber;
-//}
+    @NotBlank(message = "Contact name is required")
+    private String name;
+
+    @NotBlank(message = "Phone number is required")
+    private String phoneNumber;
+}

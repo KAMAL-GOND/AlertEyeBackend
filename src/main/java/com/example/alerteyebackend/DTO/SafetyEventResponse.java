@@ -7,10 +7,9 @@ import lombok.Data;
 
 @Data
 @Builder
-public class SafetyEventREsponse {
+public class SafetyEventResponse {
     private String id;
     private EventType type;
-
     private Severity severity;
     private Long timestamp;
     private Double latitude;
